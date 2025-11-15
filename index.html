@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Velvet Voyage | Pemesanan Hotel Mewah</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    
+    <style>
+        /* Gaya Kustom untuk nuansa Velvet Voyage */
+        .navbar-custom {
+            background-color: #662222; /* Warna biru tua/navy elegan */
+        }
+        .hero-section {
+            background: url('path/to/hotel-bg.jpg') no-repeat center center; /* Ganti dengan gambar hotel */
+            background-size: cover;
+            height: 80vh; 
+            display: flex;
+            align-items: center;
+            color: white;
+            position: relative;
+        }
+        .overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: rgba(0, 0, 0, 0.5); /* Overlay gelap */
+            z-index: 1;
+        }
+        .hero-content {
+            z-index: 2;
+            padding: 20px;
+        }
+        .search-form-card {
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 10px;
+            padding: 25px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+        .featured-room-card {
+            transition: transform 0.3s ease-in-out;
+        }
+        .featured-room-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fs-4 fw-bold" href="#">
+                <i class="fas fa-bed me-2"></i> Velvet Voyage
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#rooms">Kamar & Suite</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Tentang Kami</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Kontak</a>
+                    </li>
+                </ul>
+                <div class="d-flex">
+                    <a href="login.html" class="btn btn-outline-light me-2">Login</a>
+                    <a href="register.html" class="btn btn-warning">Daftar</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-section">
+        <div class="overlay"></div>
+        <div class="container hero-content">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center mb-4">
+                    <h1 class="display-4 fw-bold">Temukan Perjalanan Mewah Anda</h1>
+                    <p class="lead">Pesan kamar impian Anda dengan mudah dan cepat di Velvet Voyage.</p>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="search-form-card">
+                        <form class="row g-3">
+                            <div class="col-md-3">
+                                <label for="checkInDate" class="form-label text-dark">Check-in</label>
+                                <input type="date" class="form-control form-control-lg" id="checkInDate" required>
+                            </div>
+                            <div class="col-md-3">
+                                <label for="checkOutDate" class="form-label text-dark">Check-out</label>
+                                <input type="date" class="form-control form-control-lg" id="checkOutDate" required>
+                            </div>
+                            <div class="col-md-3">
+                                <label for="guests" class="form-label text-dark">Tamu</label>
+                                <select class="form-select form-select-lg" id="guests" required>
+                                    <option value="1">1 Orang</option>
+                                    <option value="2" selected>2 Orang</option>
+                                    <option value="3">3 Orang</option>
+                                    <option value="4">4+ Orang</option>
+                                </select>
+                            </div>
+                            <div class="col-md-3 d-flex align-items-end">
+                                <button type="submit" class="btn btn-primary btn-lg w-100">
+                                    <i class="fas fa-search me-2"></i> Cari Kamar
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="rooms" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Pilihan Kamar Terbaik</h2>
+                <p class="lead text-muted">Nikmati fasilitas mewah di setiap sudut kamar kami.</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card featured-room-card h-100 shadow-sm">
+                        <img src="path/to/deluxe-room.jpg" class="card-img-top" alt="Deluxe Room" style="height: 200px; object-fit: cover;">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Deluxe Room</h5>
+                            <p class="card-text text-muted">Kamar luas dengan pemandangan kota yang menakjubkan dan fasilitas modern.</p>
+                        </div>
+                        <div class="card-footer bg-white border-0">
+                            <p class="fs-5 fw-bold text-primary">Mulai dari Rp 850.000 / malam</p>
+                            <a href="#" class="btn btn-success w-100">Lihat Detail</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card featured-room-card h-100 shadow-sm">
+                        <img src="path/to/suite-room.jpg" class="card-img-top" alt="Luxury Suite" style="height: 200px; object-fit: cover;">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Executive Suite</h5>
+                            <p class="card-text text-muted">Tingkat kemewahan tertinggi dengan ruang tamu terpisah dan layanan pribadi.</p>
+                        </div>
+                        <div class="card-footer bg-white border-0">
+                            <p class="fs-5 fw-bold text-primary">Mulai dari Rp 1.500.000 / malam</p>
+                            <a href="#" class="btn btn-success w-100">Lihat Detail</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card featured-room-card h-100 shadow-sm">
+                        <img src="path/to/standard-room.jpg" class="card-img-top" alt="Standard Room" style="height: 200px; object-fit: cover;">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Standard Room</h5>
+                            <p class="card-text text-muted">Kamar nyaman dan bersih, sempurna untuk istirahat yang berkualitas.</p>
+                        </div>
+                        <div class="card-footer bg-white border-0">
+                            <p class="fs-5 fw-bold text-primary">Mulai dari Rp 500.000 / malam</p>
+                            <a href="#" class="btn btn-success w-100">Lihat Detail</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5 class="text-warning">Velvet Voyage</h5>
+                    <p class="text-sm">Jelajahi dan pesan kamar terbaik Anda sekarang juga!</p>
+                </div>
+                <div class="col-md-3">
+                    <h6 class="text-white">Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white text-decoration-none">Privacy Policy</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Terms of Service</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">FAQs</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h6 class="text-white">Kontak Kami</h6>
+                    <p class="text-sm"><i class="fas fa-map-marker-alt me-2"></i>Jl. Pemrograman No. 123, Jakarta</p>
+                    <p class="text-sm"><i class="fas fa-phone me-2"></i>+62 812-3456-7890</p>
+                    <p class="text-sm"><i class="fas fa-envelope me-2"></i>info@velvetvoyage.com</p>
+                </div>
+            </div>
+            <hr class="my-3 text-secondary">
+            <div class="text-center text-sm">
+                &copy; 2025 Velvet Voyage. Dibuat oleh Siswa PKL.
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
